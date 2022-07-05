@@ -39,3 +39,8 @@ Options:
 
 The phased haplotypes from `sgcocaller phase` may contain switch errors and need to be corrected as shown [before](https://github.com/ruqianl/sgcocaller/wiki/running-sgcocaller-phase#sgcocaller-phase)
 
+`sgcocaller swphase` does not calculate a switch score for every SNP in the list of phased hetSNPs. It first scans the chromosome and locates the SNP bins that contains the switch position. 
+
+![](https://github.com/ruqianl/sgcocaller/blob/master/images/Swphase%20scanning%20method%2010June2022.gif)
+
+For SNPs in the identified bins, `sgcocaller swphase` calculates a switch score for identifying switch positions. 
