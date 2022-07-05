@@ -39,7 +39,8 @@ Options:
 ```
 
 ## Methods 
-<img src="[drawing](https://github.com/ruqianl/sgcocaller/blob/master/images/wiki_sgphase-method.png)" alt="drawing" style="width:200px;"/>
+
+<img src="https://github.com/ruqianl/sgcocaller/blob/master/images/wiki_sgphase-method.png" alt="drawing" style="width:100px;"/>
 
 ![]()
 
