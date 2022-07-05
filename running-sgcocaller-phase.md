@@ -40,7 +40,7 @@ Options:
 
 ## Methods 
 
-<img src=https://github.com/ruqianl/sgcocaller/blob/master/images/wiki_sgphase-method.png alt="sgphase-methods" width="50%";/>
+<img src=https://github.com/ruqianl/sgcocaller/blob/master/images/wiki_sgphase-method.png alt="sgphase-methods" width="50%"/>
 
 
 
