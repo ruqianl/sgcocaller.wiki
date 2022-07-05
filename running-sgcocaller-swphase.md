@@ -60,10 +60,8 @@ The parameters that affect the high-risk SNP bin identification include:
  
 - --minPositiveSwitchScores <minPositiveSwitchScores>  the min number of continuing SNPs with positive switch scores to determine if a switch point has been found. For genuine switch points, the switch scores of nearby SNPs are positive and the peak of the switch score is at the switch position.
 
-
 - --maxUseNcells  When calculating switch scores for each SNP in the high risk SNP bins, it is not necessary to use all cells available when the number of cells is high (i.e. >500). This value can be used for choosing how many cells to use.
 
 
-<img src=https://github.com/ruqianl/sgcocaller/blob/master/images/findSwitchSpot.tif width="50%" />
-
+<img src=https://github.com/ruqianl/sgcocaller/blob/master/images/findSwitchSpot.png alt="swphase-switch-scores" width="50%"/>
 
