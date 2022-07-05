@@ -44,5 +44,24 @@ Options:
 
 
 
-To phase the list of hetSNPs, we use the SNP linkage information in the sequenced gametes. To increase efficiency, we don't start from scratch but we find a template cell and use its genotype sequence as the template haplotype. For example, the highlight cell3 in the table above.
+To phase the list of hetSNPs, we use the SNP linkage information in the sequenced gametes. To increase efficiency, we don't start from scratch but we find a template cell and use its genotype sequence as the template haplotype. For example, the highlighted cell3 in the table above is chosen as a template cell.
+
+
+When phasing each chromosome, the template cell identification aims to find a chromosome that has not inherited any crossovers thus the genotype sequence on the template chromosome represents one haplotype sequence of the diploid individual.  It may not work for every case. It can be difficult for meiosis with increased crossovers (eg. human eggs). We provide an R script (https://github.com/ruqianl/sgcocaller/blob/master/plotDiagnosticHap.R) that plots the template cell's haplotype (after inferring missing SNPs in the template) and the genotypes of another ten cells coloured by matching with the template allele or not. The example plot below show that a switch error exists in the inferred haplotype and sgcocaller swphase is needed.
+
+<img src=https://github.com/ruqianl/sgcocaller/blob/master/images/saveCellHapWithSwitch.png alt="sgphase-methods" width="50%"/>
+
+
+## Tunning parameters
+
+Most of the options listed above are self-explanatory. From our experience of analyzing different datasets here is some advice:
+- --minDP, --maxDP, are per SNP per cell measures. --minDP of 1 means the SNP is kept in the cell as long as one read is observed. --minTotalDP, --maxTotalDP are per SNP measures but summed across all cells.  You would need to increase --maxTotalDP if a lot of cells are being analyzed.
+
+- --minSNPdepth is a threshold. It is the required number of cells in which a SNP must be observed to be kept in the analysis. Increasing the threshold will reduce the number of processed and phased SNPs in the end.
+
+- --maxDissim the maximum dissimilarity for a pair of cell to be selected as potential template cells due to not having crossovers in either cell. We recommend using a small value for this option to increase the chance of the chosen template cell truly has not inherited crossovers. For noisier datasets this value can be relaxed, for example to 0.01 
+
+- --maxExpand It controls the maximum steps to take when trying to find co-existing SNPs in the support gamete and the tempalte haplotype for determining the linkage types of the missing SNP with the haplotype template. For sparser datasets, this can be increased, for example,2,000 to 3000. Larger values will increase potentially the number of phased SNPs but we still would like to keep the inferring of missing SNPs only using the "nearby" SNPs in the supporting gametes, so we don't suggest setting this to too big.
+
+ 
 
