@@ -44,3 +44,13 @@ The phased haplotypes from `sgcocaller phase` may contain switch errors and need
 ![](https://github.com/ruqianl/sgcocaller/blob/master/images/Swphase%20scanning%20method%2010June2022.gif)
 
 For SNPs in the identified bins, `sgcocaller swphase` calculates a switch score for identifying switch positions. 
+
+## Tunning parameters
+
+### SNP bin with a high risk of containing switch scores
+
+The parameters that affect the high-risk SNP bin identification include:
+- --binSize and the stepSize. They refer to the size of each bin and the moving distances between consecutive bins. Some overlap is recommeneded in case the switch point is exactly at the edge of the bin.
+- --dissimThresh. To determine whether a bin has a high risk of containing a switch point, each cell' haplotype sequence in the bin is compared with the phased haplotype. A high concordance or low concordance (such as 0.99 or 0.01) both mean that the cell does not have crossover according to the inferred haplotype. A median concordance such as 0.5 means the cell has a crossover in the middle of the SNP bin according to the inferred haplotype. The dissimilarity of each cell's haplotype sequence for SNPs in the bin is the value of min(concordance, 1 - concordance), where concordance is the proportion of matched SNP positions over the number of total SNP positions compared. 
+
+
