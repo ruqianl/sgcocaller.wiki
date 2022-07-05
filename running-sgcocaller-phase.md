@@ -40,9 +40,8 @@ Options:
 
 ## Methods 
 
-<img src="https://github.com/ruqianl/sgcocaller/blob/master/images/wiki_sgphase-method.png" alt="drawing" style="width:100px;"/>
+<img src="https://github.com/ruqianl/sgcocaller/blob/master/images/wiki_sgphase-method.png" alt="drawing" style="width:70%;"/>
 
-![]()
 
 To phase the list of hetSNPs, we use the SNP linkage information in the sequenced gametes. To increase efficiency, we don't start from scratch but we find a template cell and use its genotype sequence as the template haplotype. For example, the highlight cell3 in the table above.
 
