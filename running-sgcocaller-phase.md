@@ -52,7 +52,7 @@ When phasing each chromosome, the template cell identification aims to find a ch
 <img src=https://github.com/ruqianl/sgcocaller/blob/master/images/saveCellHapWithSwitch.png alt="sgphase-methods" width="50%"/>
 
 
-## Tunning parameters
+## Tuning parameters
 
 Most of the options listed above are self-explanatory. From our experience of analyzing different datasets here is some advice:
 - --minDP, --maxDP, are per SNP per cell measures. --minDP of 1 means the SNP is kept in the cell as long as one read is observed. --minTotalDP, --maxTotalDP are per SNP measures but summed across all cells.  You would need to increase --maxTotalDP if a lot of cells are being analyzed.
@@ -61,7 +61,7 @@ Most of the options listed above are self-explanatory. From our experience of an
 
 - --maxDissim the maximum dissimilarity for a pair of cells to be selected as potential template cells due to not having crossovers in either cell. We recommend using a small value for this option to increase the chance of the chosen template cell truly has not inherited crossovers. For noisier datasets this value can be relaxed, for example to 0.01 
 
-- --maxExpand It controls the maximum steps to take when trying to find co-existing SNPs in the support gamete and the tempalte haplotype for determining the linkage types of the missing SNP with the haplotype template. For sparser datasets, this can be increased, for example,2,000 to 3000. Larger values will increase potentially the number of phased SNPs but we still would like to keep the inferring of missing SNPs only using the "nearby" SNPs in the supporting cells , so we don't suggest setting this to too big.
+- --maxExpand It controls the maximum steps to take when trying to find co-existing SNPs in the support gamete and the tempalte haplotype for determining the linkage types of the missing SNP with the haplotype template. For sparser datasets, this can be increased, for example,2,000 to 3000. Larger values will increase potentially the number of phased SNPs but we still would like to keep the inferring of missing SNPs only using the "nearby" SNPs in the supporting cells, so we don't suggest setting this to too big.
 
  
 - --posteriorProbMin It controls how much "evidence" is required from the supporting cells when inferring missing SNPs in the template haplotype. There are two linkage types by the supporting cells, for example in the table above, for each missing in template cell3, the other cells provide linkage information that either puts 1 or 2 in the current sequence of haplotype in cell 3. With an error rate of 0.1, if only 3 cells provide linkage information, a posteriorProbMin of 0.9 can correspond to 1) only one cell provides such linkage support and no other cells supporting the alternative linkage; 2) Or two cells provide such linkage support and one cell provides support for the alternative linkage.
