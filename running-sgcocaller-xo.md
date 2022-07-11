@@ -58,7 +58,7 @@ A text file with only one column and it is the list of cell barcodes we are call
 - If the VCF file contains the phased haplotypes, which means that the GT field for each SNP has value of 0|1 or 1|0, then the `--phased` option should be supplied.
 - If the gametes are from an individual in the F1 generation and the sequence of REF and ALT alleles in the supplied VCF are the two haplotypes of the individual, the `--phased` option should be left out.
  
-## Tunning parameters
+## Tuning parameters
 
 Since we are looking at the chromosomes in haploid gametes, at each SNP position, we expect to only observe the REF allele or ALT allele. We model the ALT allele counts using two binomial distributions each with a different success rate corresponding to the REF state (`--thetaREF`) or the ALT state (`--thetaALT`) at each SNP on each chromosome in each gamete.
 
