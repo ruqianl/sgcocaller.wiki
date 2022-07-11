@@ -45,7 +45,7 @@ The phased haplotypes from `sgcocaller phase` may contain switch errors and need
 
 For SNPs in the identified bins, `sgcocaller swphase` calculates a switch score for identifying switch positions. 
 
-## Tunning parameters
+## Tuning parameters
 
 ### SNP bin with a high risk of containing switch scores
 
