@@ -6,7 +6,7 @@ sgcocaller provides two main functions: 1) Generate phased haplotypes for diploi
 
 Executable modules in sgcocaller includes:
 ### * sgcocaller phase
-1. Find a haplotype template (a haplotype sequence contributed by a chosen gamete, See Methods in published manuscript)
+1. Find a haplotype template (a haplotype sequence contributed by a chosen gamete, See Methods in manuscript)
 2. Filling in missing SNPs in the template and correcting genotyping errors in the template using hetSNPs linkage information in the gametes
 ### * sgcocaller swphase
 For correction switch errors in the inferred haplotypes by sgcocaller phase. This step is not always necessary.
